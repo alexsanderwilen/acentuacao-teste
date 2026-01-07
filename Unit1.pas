@@ -25,7 +25,7 @@ implementation
 
 procedure TForm1.Button1Click(Sender: TObject);
 begin
-ShowMessage('Só para exemplificar acetuação');
+ShowMessage('SÃ³ para exemplificar acetuaÃ§Ã£o, alterada');
 end;
 
 end.
