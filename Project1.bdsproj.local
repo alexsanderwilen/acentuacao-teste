@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/01/07 14:58:16.781.pas,C:\Users\alexsander.wilen\Documents\Borland Studio Projects\Unit1.pas=C:\appTeste\Unit1.pas</Transaction>
+    <Transaction>2026/01/07 14:58:16.781.dfm,C:\Users\alexsander.wilen\Documents\Borland Studio Projects\Unit1.dfm=C:\appTeste\Unit1.dfm</Transaction>
+    <Transaction>2026/01/07 14:58:18.611.bdsproj,C:\Users\alexsander.wilen\Documents\Borland Studio Projects\Project1.bdsproj=C:\appTeste\Project1.bdsproj</Transaction>
+  </Transactions>
+</BorlandProject>
